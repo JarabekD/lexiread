@@ -1,3 +1,41 @@
+# --- Node / React Native / Expo ---
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+*.log
+
+# --- Environment & Secrets (NEVER commit these) ---
+.env
+.env.*
+!.env.example
+
+# --- Python ETL tooling ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Raw dictionaries & generated SQLite packs ---
+*.jsonl
+*.jsonl.gz
+*.sqlite
+*.sqlite3
+*.db
+scripts/dict-etl/raw/
+scripts/dict-etl/out/
+
+# --- OS / Editor noise ---
+.DS_Store
+Thumbs.db
+
 # Logs
 logs
 *.log
